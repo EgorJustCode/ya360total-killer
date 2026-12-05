@@ -40,7 +40,7 @@ internal static class Net
     private static HttpClient Create()
     {
         var http = new HttpClient { Timeout = TimeSpan.FromMinutes(20) };
-        http.DefaultRequestHeaders.UserAgent.ParseAdd("ya360total-killer/0.5");
+        http.DefaultRequestHeaders.UserAgent.ParseAdd("ya360total-killer/0.6");
         return http;
     }
 
